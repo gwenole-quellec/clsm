@@ -8,8 +8,6 @@ A central distinction is made between **desirable representation properties**, *
 
 The repository provides reproducible experiments in a controlled synthetic environment, illustrating how different training objectives can favor different representation characteristics. The observed trade-offs are empirical and depend on the experimental setting; they are not claims of universal incompatibility between representation properties.
 
----
-
 ## Representation properties
 
 The article discusses six complementary properties:
@@ -25,8 +23,6 @@ The article discusses six complementary properties:
 
 These properties are conceptually distinct from the losses used during training and from the metrics used during evaluation. Their relationships depend on the task, data distribution, model class, and optimization procedure.
 
----
-
 ## Constrained Latent State Modeling
 
 To investigate how these constraints interact, I developed CLSM (Constrained Latent State Modeling), an experimental framework that combines configurable training objectives with independent representation diagnostics.
@@ -34,8 +30,6 @@ To investigate how these constraints interact, I developed CLSM (Constrained Lat
 <p align="center">
   <img src="logo.png" width="220">
 </p>
-
----
 
 ## Repository contents
 
@@ -50,8 +44,6 @@ This repository provides:
 - visualization utilities supporting the article and its supplementary material.
 
 The implementation is intended to reproduce and examine the illustrative experiments, not to provide a new general-purpose representation-learning algorithm.
-
----
 
 ## Experimental implementation
 
@@ -69,8 +61,6 @@ These diagnostics provide complementary evidence but do not establish predictive
 
 A lightweight pareto probe profile supports large configuration sweeps, while a full profile includes additional nonlinear, temporal, CCA, and nuisance diagnostics.
 
----
-
 ## Installation
 
 ```bash
@@ -83,8 +73,6 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
----
-
 ## Generate the toy dataset
 
 ```bash
@@ -92,8 +80,6 @@ python -m toy.environment \
   --metadata toy/metadata.json \
   --output-dir data
 ```
-
----
 
 ## Run selected configurations
 
@@ -105,8 +91,6 @@ python -m scripts.run_presets \
 ```
 
 Training outputs are written to `runs/`.
-
----
 
 ## Run the constraint sweep
 
@@ -129,8 +113,6 @@ python -m scripts.constraint_sweep \
 
 The sweep evaluates a finite set of training configurations on the validation split and constructs empirical pairwise Pareto fronts from five representation-level metrics. These fronts characterize the sampled configurations and do not establish universal incompatibilities between representation properties.
 
----
-
 ## Repository structure
 
 - [`clsm/`](clsm/) — shared model and training components
@@ -138,8 +120,6 @@ The sweep evaluates a finite set of training configurations on the validation sp
 - [`scripts/`](scripts/) — training, evaluation, sweep, and visualization pipelines
 - [`model_cards/`](model_cards/) — conceptual comparisons of representative methods
 - [`implementation/`](implementation/) — implementation and reproducibility documentation
-
----
 
 ## Paper
 
@@ -161,8 +141,6 @@ The recommended citation is:
 ```
 
 Publication details and DOI will be added when available.
-
----
 
 ## License
 
