@@ -142,6 +142,4 @@ The recommended citation is:
 
 Publication details and DOI will be added when available.
 
-## License
-
-This project is released under the MIT License.
+License: [MIT](LICENSE).
