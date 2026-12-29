@@ -1,5 +1,18 @@
 # What competing constraints reveal about representation learning
 
+```text
+     \             /
+      \   _____   /
+     _ v /     \ v _
+    / '-'       '-' \
+ -->)    o     O    (<--    Competing constraints.
+    \_     /\/     _/       Shaping representations.
+      \_.       ._/
+       ^ \_____/ ^
+      /           \
+     /             \
+```
+
 This repository accompanies the article *What competing constraints reveal about representation learning*, accepted for publication in *Patterns* (Cell Press).
 
 The article examines representation learning through six complementary properties of latent states: predictive sufficiency, minimality, temporal coherence, observation compatibility, nuisance invariance, and structural constraints. These properties provide different ways to characterize what a representation should preserve, discard, or organize. They are neither assumed to be independent nor intended as an exhaustive taxonomy.
@@ -26,10 +39,6 @@ These properties are conceptually distinct from the losses used during training 
 ## Constrained Latent State Modeling
 
 To investigate how these constraints interact, I developed CLSM (Constrained Latent State Modeling), an experimental framework that combines configurable training objectives with independent representation diagnostics.
-
-<p align="center">
-  <img src="logo.png" width="220">
-</p>
 
 ## Repository contents
 
